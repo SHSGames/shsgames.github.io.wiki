@@ -1,4 +1,4 @@
-`app.setDarkMode(boolean dark)`:
+`app.setDarkMode(boolean dark)`
 
 If `dark === true`, SHSGames will apply all the styles from `src/less/overrides-dark.less`
 
